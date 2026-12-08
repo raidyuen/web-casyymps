@@ -1,0 +1,155 @@
+﻿<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=big5">
+<title>以下房號可前往禮堂</title>
+
+</head>
+
+<body style="background-color: #E2EE89";>
+
+
+<script>
+function get_num(num){
+	document.getElementById('img').src="pic1/class"+num+".png";<!--班別圖片檔名CLASS開頭1尾--!>
+	}
+
+
+<!--點選後綠色--!>
+function C1(){
+	document.getElementById("btn1A").style="background-color: #53FF53";
+	}
+function C2(){
+	document.getElementById("btn1B").style="background-color: #53FF53";
+	}
+function C3(){
+	document.getElementById("btn1C").style="background-color: #53FF53";
+	}
+function C4(){
+	document.getElementById("btn1D").style="background-color: #53FF53";
+	}
+function C5(){
+	document.getElementById("btn1E").style="background-color: #53FF53";
+	}
+
+
+
+
+
+
+
+<!--點選後聲音--!>
+function p1() {
+        const audio = document.createElement("audio");
+        audio.src = "mic2/p1.mp3";
+        audio.play();
+      }
+
+function p2() {
+        const audio = document.createElement("audio");
+        audio.src = "mic2/p2.mp3";
+        audio.play();
+      }
+function p3() {
+        const audio = document.createElement("audio");
+        audio.src = "mic2/p3.mp3";
+        audio.play();
+      }
+function p4() {
+        const audio = document.createElement("audio");
+        audio.src = "mic2/p4.mp3";
+        audio.play();
+      }
+function p5() {
+        const audio = document.createElement("audio");
+        audio.src = "mic2/p5.mp3";
+        audio.play();
+      }
+
+
+<!--點選後取消大字--!>
+function CC(){
+	document.getElementById('img').style.display = "none";
+
+	}
+<!--點選後取消細字加變回原色--!>
+function CC1(){
+		document.getElementById("btn1A").style="background-color: default";
+	}
+
+function CC2(){
+		document.getElementById("btn1B").style="background-color: default";
+	}
+
+function CC3(){
+		document.getElementById("btn1C").style="background-color: default";
+	}
+
+function CC4(){
+		document.getElementById("btn1D").style="background-color: default";
+	}
+
+function CC5(){
+		document.getElementById("btn1E").style="background-color: default";
+	}
+
+
+</script>
+
+
+<center>
+<table width="100%" style="table-layout:fixed" cellpadding="10" border="1">
+<tbody>
+<tr>
+<td width="50%"><center><span style="font-size: 12px; font-size: 3vw; white-space: nowrap">前往打針前請準備家長同意書，學生手冊或護照，出世紙或身份證</span></center></td>
+</tr>
+<tr>
+<td width="50%"><center><span style="font-size: 12px; font-size: 3vw; white-space: nowrap">以下房號可前往禮堂</span></center></td>
+</tr>
+
+<tr>
+<td width="8%">
+<center>
+<img id="img" src="pic1/class0.png"  width="30%"><!--準備圖片位置--!>
+</center>
+</td>
+</tr>
+</table>
+
+
+
+
+
+
+<P>
+<center><!--按鈕位置--!>
+<table  width="80%" style="table-layout:fixed">
+<tr>
+<td>&nbsp;</td>
+<td><center><button id="btn1A" onclick="get_num('1'); C1(); p1();">A</button></center></td>
+<td><center><button id="btn1B" onclick="get_num('2'); C2(); p2();">B</button></center></td>
+<td><center><button id="btn1C" onclick="get_num('3'); C3(); p3();">C</button></center></td>
+<td><center><button id="btn1D" onclick="get_num('4'); C4(); p4();">D</button></center></td>
+<td><center><button id="btn1E" onclick="get_num('5'); C5(); p5();">E</button></center></td>
+
+
+</tr>
+
+<tr>
+<td><center><button onclick="get_num('0');">C</button><BR></center></td>
+<td><center><button onclick="CC1()">CA</button><BR></center></td>
+<td><center><button onclick="CC2()">CB</button><BR></center></td>
+<td><center><button onclick="CC3()">CC</button><BR></center></td>
+<td><center><button onclick="CC4()">CD</button><BR></center></td>
+<td><center><button onclick="CC5()">CE</button><BR></center></td>
+<td><center><button onclick="javascript:window.location.reload()">↻</button><BR></center></td>
+</tr>
+</center>
+</table>
+
+
+</body> 
+
+
+
+</head>
+</html>

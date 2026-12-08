@@ -1,0 +1,585 @@
+﻿<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=big5">
+<title>準備放學</title>
+
+</head>
+
+<body style="background-color: #E2EE89";>
+
+
+<script>
+function get_num(num){
+	document.getElementById('img').src="pic/class"+num+".png";<!--班別圖片檔名CLASS開頭1尾--!>
+	}
+
+
+<!--點選後綠色--!>
+function C1(){
+	document.getElementById("btn1A").style="background-color: #53FF53";
+	}
+function C2(){
+	document.getElementById("btn1B").style="background-color: #53FF53";
+	}
+function C3(){
+	document.getElementById("btn1C").style="background-color: #53FF53";
+	}
+function C4(){
+	document.getElementById("btn1D").style="background-color: #53FF53";
+	}
+function C5(){
+	document.getElementById("btn1E").style="background-color: #53FF53";
+	}
+function C6(){
+	document.getElementById("btn2A").style="background-color: #53FF53";
+	}
+function C7(){
+	document.getElementById("btn2B").style="background-color: #53FF53";
+	}
+function C8(){
+	document.getElementById("btn2C").style="background-color: #53FF53";
+	}
+function C9(){
+	document.getElementById("btn2D").style="background-color: #53FF53";
+	}
+function C10(){
+	document.getElementById("btn2E").style="background-color: #53FF53";
+	}
+function C11(){
+	document.getElementById("btn3A").style="background-color: #53FF53";
+	}
+function C12(){
+	document.getElementById("btn3B").style="background-color: #53FF53";
+	}
+function C13(){
+	document.getElementById("btn3C").style="background-color: #53FF53";
+	}
+function C14(){
+	document.getElementById("btn3D").style="background-color: #53FF53";
+	}
+function C15(){
+	document.getElementById("btn3E").style="background-color: #53FF53";
+	}
+function C16(){
+	document.getElementById("btn4A").style="background-color: #53FF53";
+	}
+function C17(){
+	document.getElementById("btn4B").style="background-color: #53FF53";
+	}
+function C18(){
+	document.getElementById("btn4C").style="background-color: #53FF53";
+	}
+function C19(){
+	document.getElementById("btn4D").style="background-color: #53FF53";
+	}
+function C20(){
+	document.getElementById("btn4E").style="background-color: #53FF53";
+	}
+function C21(){
+	document.getElementById("btn5A").style="background-color: #53FF53";
+	}
+function C22(){
+	document.getElementById("btn5B").style="background-color: #53FF53";
+	}
+function C23(){
+	document.getElementById("btn5C").style="background-color: #53FF53";
+	}
+function C24(){
+	document.getElementById("btn5D").style="background-color: #53FF53";
+	}
+function C25(){
+	document.getElementById("btn5E").style="background-color: #53FF53";
+	}
+function C26(){
+	document.getElementById("btn6A").style="background-color: #53FF53";
+	}
+function C27(){
+	document.getElementById("btn6B").style="background-color: #53FF53";
+	}
+function C28(){
+	document.getElementById("btn6C").style="background-color: #53FF53";
+	}
+function C29(){
+	document.getElementById("btn6D").style="background-color: #53FF53";
+	}
+function C30(){
+	document.getElementById("btn6E").style="background-color: #53FF53";
+	}
+
+
+<!--點選後已放學顯示--!>
+function O1(){
+	document.getElementById('kImg1').style.display = "block";
+	}
+function O2(){
+	document.getElementById('kImg2').style.display = "block";
+	}
+function O3(){
+	document.getElementById('kImg3').style.display = "block";
+	}
+function O4(){
+	document.getElementById('kImg4').style.display = "block";
+	}
+function O5(){
+	document.getElementById('kImg5').style.display = "block";
+	}
+function O6(){
+	document.getElementById('kImg6').style.display = "block";
+	}
+function O7(){
+	document.getElementById('kImg7').style.display = "block";
+	}
+function O8(){
+	document.getElementById('kImg8').style.display = "block";
+	}
+function O9(){
+	document.getElementById('kImg9').style.display = "block";
+	}
+function O10(){
+	document.getElementById('kImg10').style.display = "block";
+	}
+function O11(){
+	document.getElementById('kImg11').style.display = "block";
+	}
+function O12(){
+	document.getElementById('kImg12').style.display = "block";
+	}
+function O13(){
+	document.getElementById('kImg13').style.display = "block";
+	}
+function O14(){
+	document.getElementById('kImg14').style.display = "block";
+	}
+function O15(){
+	document.getElementById('kImg15').style.display = "block";
+	}
+function O16(){
+	document.getElementById('kImg16').style.display = "block";
+	}
+function O17(){
+	document.getElementById('kImg17').style.display = "block";
+	}
+function O18(){
+	document.getElementById('kImg18').style.display = "block";
+	}
+function O19(){
+	document.getElementById('kImg19').style.display = "block";
+	}
+function O20(){
+	document.getElementById('kImg20').style.display = "block";
+	}
+function O21(){
+	document.getElementById('kImg21').style.display = "block";
+	}
+function O22(){
+	document.getElementById('kImg22').style.display = "block";
+	}
+function O23(){
+	document.getElementById('kImg23').style.display = "block";
+	}
+function O24(){
+	document.getElementById('kImg24').style.display = "block";
+	}
+function O25(){
+	document.getElementById('kImg25').style.display = "block";
+	}
+function O26(){
+	document.getElementById('kImg26').style.display = "block";
+	}
+function O27(){
+	document.getElementById('kImg27').style.display = "block";
+	}
+function O28(){
+	document.getElementById('kImg28').style.display = "block";
+	}
+function O29(){
+	document.getElementById('kImg29').style.display = "block";
+	}
+function O30(){
+	document.getElementById('kImg30').style.display = "block";
+	}
+
+
+
+
+
+<!--點選後聲音--!>
+function p1() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p1.mp3";
+        audio.play();
+      }
+
+function p2() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p2.mp3";
+        audio.play();
+      }
+function p3() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p3.mp3";
+        audio.play();
+      }
+function p4() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p4.mp3";
+        audio.play();
+      }
+function p5() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p5.mp3";
+        audio.play();
+      }
+function p6() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p6.mp3";
+        audio.play();
+      }
+function p7() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p7.mp3";
+        audio.play();
+      }
+
+function p8() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p8.mp3";
+        audio.play();
+      }
+function p9() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p9.mp3";
+        audio.play();
+      }
+function p10() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p10.mp3";
+        audio.play();
+      }
+function p11() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p11.mp3";
+        audio.play();
+      }
+function p12() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p12.mp3";
+        audio.play();
+      }
+function p13() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p13.mp3";
+        audio.play();
+      }
+function p14() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p14.mp3";
+        audio.play();
+      }
+function p15() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p15.mp3";
+        audio.play();
+      }
+function p16() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p16.mp3";
+        audio.play();
+      }
+function p17() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p17.mp3";
+        audio.play();
+      }
+function p18() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p18.mp3";
+        audio.play();
+      }
+function p19() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p19.mp3";
+        audio.play();
+      }
+function p20() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p20.mp3";
+        audio.play();
+      }
+function p21() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p21.mp3";
+        audio.play();
+      }
+function p22() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p22.mp3";
+        audio.play();
+      }
+function p23() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p23.mp3";
+        audio.play();
+      }
+function p24() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p24.mp3";
+        audio.play();
+      }
+function p25() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p25.mp3";
+        audio.play();
+      }
+function p26() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p26.mp3";
+        audio.play();
+      }
+function p27() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p27.mp3";
+        audio.play();
+      }
+function p28() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p28.mp3";
+        audio.play();
+      }
+function p29() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p29.mp3";
+        audio.play();
+      }
+
+function p30() {
+        const audio = document.createElement("audio");
+        audio.src = "mic/p30.mp3";
+        audio.play();
+      }
+
+<!--點選後取消大字--!>
+function CC(){
+	document.getElementById('img').style.display = "none";
+
+	}
+<!--點選後取消細字加變回原色--!>
+function CC1(){
+	document.getElementById('kImg1').style.display = "none";
+	document.getElementById("btn1A").style="background-color: default";
+	}
+
+function CC2(){
+	document.getElementById('kImg2').style.display = "none";
+	document.getElementById("btn1B").style="background-color: default";
+	}
+
+function CC3(){
+	document.getElementById('kImg3').style.display = "none";
+	document.getElementById("btn1C").style="background-color: default";
+	}
+
+function CC4(){
+	document.getElementById('kImg4').style.display = "none";
+	document.getElementById("btn1D").style="background-color: default";
+	}
+
+function CC5(){
+	document.getElementById('kImg5').style.display = "none";
+	document.getElementById("btn1E").style="background-color: default";
+	}
+
+function CC6(){
+	document.getElementById('kImg6').style.display = "none";
+	document.getElementById("btn2A").style="background-color: default";
+	}
+
+function CC7(){
+	document.getElementById('kImg7').style.display = "none";
+	document.getElementById("btn2B").style="background-color: default";
+	}
+
+function CC8(){
+	document.getElementById('kImg8').style.display = "none";
+	document.getElementById("btn2C").style="background-color: default";
+	}
+
+function CC9(){
+	document.getElementById('kImg9').style.display = "none";
+	document.getElementById("btn2D").style="background-color: default";
+	}
+
+function CC10(){
+	document.getElementById('kImg10').style.display = "none";
+	document.getElementById("btn2E").style="background-color: default";
+	}
+
+function CC11(){
+	document.getElementById('kImg11').style.display = "none";
+	document.getElementById("btn3A").style="background-color: default";
+	}
+
+function CC12(){
+	document.getElementById('kImg12').style.display = "none";
+	document.getElementById("btn3B").style="background-color: default";
+	}
+
+function CC13(){
+	document.getElementById('kImg13').style.display = "none";
+	document.getElementById("btn3C").style="background-color: default";
+	}
+
+function CC14(){
+	document.getElementById('kImg14').style.display = "none";
+	document.getElementById("btn3D").style="background-color: default";
+	}
+
+function CC15(){
+	document.getElementById('kImg15').style.display = "none";
+	document.getElementById("btn3E").style="background-color: default";
+	}
+
+</script>
+
+
+<center>
+<table width="100%" style="table-layout:fixed" cellpadding="10" border="1">
+<tbody><tr>
+<td width="50%"><center><span style="font-size: 12px; font-size: 3vw; white-space: nowrap">現在準備放學的班別是</span></center></td>
+<td width="50%"><center><span style="font-size: 12px; font-size: 3vw; white-space: nowrap">已放學的班別是</font></center></td>
+</tr>
+
+<tr>
+<td width="50%">
+<center>
+<img id="img" src="pic/class0.png"  width="100%"><!--準備圖片位置--!>
+</center>
+</td>
+
+<td width="50%">
+
+<table width="100%" height=80%" style="table-layout:fixed">
+
+<tr width="8%">
+<td><center>
+<img src='pic/class1.png' width="100%" id="kImg1" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class2.png' width="100%" id="kImg2" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class3.png' width="100%" id="kImg3" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class4.png' width="100%" id="kImg4" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class5.png' width="100%" id="kImg5" style='display:none' >
+</td>
+</tr>
+
+
+<tr width="8%">
+<td><center>
+<img src='pic/class6.png' width="100%" id="kImg6" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class7.png' width="100%" id="kImg7" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class8.png' width="100%" id="kImg8" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class9.png' width="100%" id="kImg9" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class10.png' width="100%" id="kImg10" style='display:none' >
+</td>
+</tr>
+
+
+<tr width="8%">
+<td><center>
+<img src='pic/class11.png' width="100%" id="kImg11" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class12.png' width="100%" id="kImg12" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class13.png' width="100%" id="kImg13" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class14.png' width="100%" id="kImg14" style='display:none' >
+</td>
+<td><center>
+<img src='pic/class15.png' width="100%" id="kImg15" style='display:none' >
+</td>
+</tr>
+
+</center>
+</tr>
+</table>
+
+</td>
+
+</tr>
+</table>
+</center>
+
+
+
+
+
+
+<P>
+<center><!--按鈕位置--!>
+<table  width="80%" style="table-layout:fixed">
+<tr>
+<td>&nbsp;</td>
+<td><center><button id="btn1A" onclick="get_num('1'); C1(); O1(); p1();">1A</button></center></td>
+<td><center><button id="btn1B" onclick="get_num('2'); C2(); O2(); p2();">1B</button></center></td>
+<td><center><button id="btn1C" onclick="get_num('3'); C3(); O3(); p3();">1C</button></center></td>
+<td><center><button id="btn1D" onclick="get_num('4'); C4(); O4(); p4();">1D</button></center></td>
+<td><center><button id="btn1E" onclick="get_num('5'); C5(); O5(); p5();">1E</button></center></td>
+<td><center><button id="btn2A" onclick="get_num('6'); C6(); O6(); p6();">2A</button></center></td>
+<td><center><button id="btn2B" onclick="get_num('7'); C7(); O7(); p7();">2B</button></center></td>
+<td><center><button id="btn2C" onclick="get_num('8'); C8(); O8(); p8();">2C</button></center></td>
+<td><center><button id="btn2D" onclick="get_num('9'); C9(); O9(); p9();">2D</button></center></td>
+<td><center><button id="btn2E" onclick="get_num('10'); C10(); O10(); p10();">2E</button></center></td>
+<td><center><button id="btn3A" onclick="get_num('11'); C11(); O11(); p11();">3A</button></center></td>
+<td><center><button id="btn3B" onclick="get_num('12'); C12(); O12(); p12();">3B</button></center></td>
+<td><center><button id="btn3C" onclick="get_num('13'); C13(); O13(); p13();">3C</button></center></td>
+<td><center><button id="btn3D" onclick="get_num('14'); C14(); O14(); p14();">3D</button></center></td>
+<td><center><button id="btn3E" onclick="get_num('15'); C15(); O15(); p15();">3E</button></center></td>
+
+</tr>
+
+<tr>
+<td><center><button onclick="get_num('0');">C</button><BR></center></td>
+<td><center><button onclick="CC1()">C1A</button><BR></center></td>
+<td><center><button onclick="CC2()">C1B</button><BR></center></td>
+<td><center><button onclick="CC3()">C1C</button><BR></center></td>
+<td><center><button onclick="CC4()">C1D</button><BR></center></td>
+<td><center><button onclick="CC5()">C1E</button><BR></center></td>
+<td><center><button onclick="CC6()">C2A</button><BR></center></td>
+<td><center><button onclick="CC7()">C2B</button><BR></center></td>
+<td><center><button onclick="CC8()">C2C</button><BR></center></td>
+<td><center><button onclick="CC9()">C2D</button><BR></center></td>
+<td><center><button onclick="CC10()">C2E</button><BR></center></td>
+<td><center><button onclick="CC11()">C3A</button><BR></center></td>
+<td><center><button onclick="CC12()">C3B</button><BR></center></td>
+<td><center><button onclick="CC13()">C3C</button><BR></center></td>
+<td><center><button onclick="CC14()">C3D</button><BR></center></td>
+<td><center><button onclick="CC15()">C3E</button><BR></center></td>
+<td><center><button onclick="javascript:window.location.reload()">↻</button><BR></center></td>
+</tr>
+</center>
+</table>
+
+
+</body> 
+
+
+
+</head>
+</html>
